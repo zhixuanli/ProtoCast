@@ -24,6 +24,10 @@ Chinese Media Coverage
 - [极市平台](https://mp.weixin.qq.com/s/pQOFsUxLDO4gKypUeJXFdA)
 - [HyperAI](https://hyper.ai/cn/news/protocast)
 
+English Media Coverage
+
+- [AIhub](https://aihub.org/2026/12/17/two-cities-both-at-20c-why-does-ai-give-them-different-forecasts/)
+
 ## Contents
 
 - [Requirements](#requirements)
